@@ -1,0 +1,11 @@
+{
+  "target": "creature",
+  "mode": "single",
+  "prompt": "",
+  "role": "",
+  "input": "/workspace/artifacts/imagine_images/ef714356-5e46-426e-8f63-1849ae736a9e.jpg",
+  "threshold": 120,
+  "edge_threshold": 160,
+  "duration": 200,
+  "single_size": 512
+}

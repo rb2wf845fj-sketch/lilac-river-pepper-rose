@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Fern and Fang">
+  <rect width="32" height="32" rx="7" fill="#0C110E"/>
+  <path fill="#E4E0D4" d="M5.5 5.2h7.2L10.6 24.4c-.4 2.6-2.6 3.8-4.6 2.2L5.5 5.2z"/>
+  <path fill="#D4A24A" d="M18.4 5.2h8.1l2 21.6c.3 2.7-2.4 4.2-4.8 2.5L18.4 5.2z"/>
+  <path fill="#C4513A" d="M13.6 6.2 16.4 25.8h-2.6L11.2 6.2h2.4z"/>
+</svg>

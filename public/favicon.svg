@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Extinct Dino World">
+  <rect width="32" height="32" rx="7" fill="#0c110e"/>
+  <g fill="#e4e0d4">
+    <ellipse cx="16" cy="7.4" rx="3.1" ry="4.6"/>
+    <ellipse cx="8.2" cy="12.2" rx="2.7" ry="4.3" transform="rotate(-32 8.2 12.2)"/>
+    <ellipse cx="23.8" cy="12.2" rx="2.7" ry="4.3" transform="rotate(32 23.8 12.2)"/>
+    <path d="M8.6 17.2c.4-2.4 3.2-4 7.4-4s7 1.6 7.4 4c.3 2.2-1.2 5.6-3.4 7.1-1.4.9-2.6 1.2-4 1.2s-2.6-.3-4-1.2c-2.2-1.5-3.7-4.9-3.4-7.1z"/>
+  </g>
+  <g fill="#d4a24a">
+    <circle cx="16" cy="3.6" r="1.15"/>
+    <circle cx="5.5" cy="9.2" r="1.05"/>
+    <circle cx="26.5" cy="9.2" r="1.05"/>
+  </g>
+</svg>

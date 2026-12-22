@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Extinct Dino World",
+      "hasCanvas": false,
+      "bodyTextLen": 38,
+      "bodyTextHash": "d64569cb31a06a61827243f5ef28bd2f0881ee71ca4dbedd3b78a3974c17507b",
+      "bodyTextPrefix": "EXTINCT Dino World 6% Created by Anmar",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-dev.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Extinct Dino World",
+      "hasCanvas": false,
+      "bodyTextLen": 39,
+      "bodyTextHash": "ece3f7ab491feed554957abb88a3fbfef0e8442aea73060c3f39f4be8f6465a7",
+      "bodyTextPrefix": "EXTINCT Dino World 85% Created by Anmar",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-dev-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-dev.json"
+}

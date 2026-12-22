@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #12100e;
+  --color-surface: #1c1814;
+  --color-surface-2: #2a241c;
+  --color-fg: #f3eadc;
+  --color-muted: #b3a694;
+  --color-gold: #c6a15a;
+  --color-gold-ink: #1c1408;
+  --color-fern: #6d8a58;
+  --color-fern-ink: #10160c;
+  --color-threat: #a34532;
+  --color-threat-ink: #1c0c08;
+  --color-line: #3a3228;
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 0.75rem;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    line-height: 1.5;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input {
+    user-select: text;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-gold-ink);
+  }
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.nav-pad {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.press:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.xp-fill {
+  transition: width 240ms ease;
+}
+
+.park-ground {
+  background:
+    radial-gradient(ellipse at 30% 72%, color-mix(in srgb, var(--color-fern) 28%, var(--color-bg)) 0%, transparent 46%),
+    radial-gradient(ellipse at 74% 30%, color-mix(in srgb, var(--color-gold) 16%, transparent) 0%, transparent 26%),
+    linear-gradient(165deg, var(--color-surface-2), var(--color-bg) 55%);
+}
+
+.hit-shake {
+  animation: hit 0.28s linear;
+}
+
+.dino-bob {
+  animation: bob 2.8s ease-in-out infinite;
+}
+
+.fuse-sway-a,
+.fuse-sway-b {
+  display: inline-flex;
+}
+
+.fuse-sway-a {
+  animation: fuse-a 2.2s ease-in-out infinite;
+}
+
+.fuse-sway-b {
+  margin-left: -18px;
+  animation: fuse-b 2.2s ease-in-out infinite;
+}
+
+.sprite-pop {
+  animation: pop-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.floater {
+  animation: float-up 0.95s ease-out forwards;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes fuse-a {
+  0%,
+  100% {
+    transform: translateX(-6px) rotate(-3deg);
+  }
+  50% {
+    transform: translateX(4px) rotate(2deg);
+  }
+}
+
+@keyframes fuse-b {
+  0%,
+  100% {
+    transform: translateX(6px) rotate(3deg);
+  }
+  50% {
+    transform: translateX(-4px) rotate(-2deg);
+  }
+}
+
+@keyframes hit {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-3px);
+  }
+  75% {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0.86);
+  }
+  55% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dino-bob,
+  .fuse-sway-a,
+  .fuse-sway-b,
+  .sprite-pop,
+  .floater,
+  .xp-fill,
+  .hit-shake,
+  .press:active:not(:disabled) {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}
